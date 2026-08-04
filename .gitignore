@@ -1,0 +1,10 @@
+node_modules/
+data/
+uploads/products/*
+uploads/avatars/*
+!uploads/products/.gitkeep
+!uploads/avatars/.gitkeep
+Nana/
+.DS_Store
+*.log
+.env

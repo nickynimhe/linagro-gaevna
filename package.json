@@ -1,0 +1,21 @@
+{
+  "name": "linagro-gaevna",
+  "version": "1.0.0",
+  "description": "Plataforma LINAGRO GAEVNA — comercialización agrícola en línea",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "uuid": "^11.1.0"
+  }
+}

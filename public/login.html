@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar — LINAGRO GAEVNA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="auth-shell">
+    <aside class="auth-showcase">
+      <div class="auth-showcase__content">
+        <a class="brand" href="/" style="margin-bottom:1.5rem">
+          <img src="/assets/logo.png" alt="" />
+          <span>LINAGRO GAEVNA</span>
+        </a>
+        <h1>Del campo a tu mesa</h1>
+        <p>
+          Una plataforma digital que une a los productores de Facatativá con los consumidores,
+          elimina intermediarios y promueve precios justos.
+        </p>
+      </div>
+    </aside>
+
+    <main class="auth-panel">
+      <div class="auth-card">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab is-active" data-tab="login">Entrar</button>
+          <button type="button" class="auth-tab" data-tab="register">Crear cuenta</button>
+        </div>
+
+        <form id="login-form">
+          <h2 style="margin-bottom:0.35rem">Bienvenido</h2>
+          <p style="margin-bottom:1.2rem">Accede a tu panel según tu perfil.</p>
+          <label class="field">Correo
+            <input type="email" name="email" required placeholder="tu@correo.com" />
+          </label>
+          <label class="field">Contraseña
+            <input type="password" name="password" required placeholder="••••••••" />
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Entrar</button>
+        </form>
+
+        <form id="register-form" hidden>
+          <h2 style="margin-bottom:0.35rem">Únete a LINAGRO</h2>
+          <p style="margin-bottom:1rem">Elige tu perfil para empezar.</p>
+          <label class="field">Nombre completo
+            <input type="text" name="name" required placeholder="Tu nombre" />
+          </label>
+          <label class="field">Correo
+            <input type="email" name="email" required placeholder="tu@correo.com" />
+          </label>
+          <label class="field">Contraseña
+            <input type="password" name="password" required minlength="4" placeholder="Mínimo 4 caracteres" />
+          </label>
+          <label class="field">Teléfono / WhatsApp
+            <input type="tel" name="phone" placeholder="322 548 8662" />
+          </label>
+          <div class="role-grid">
+            <label class="role-card">
+              <input type="radio" name="role" value="comprador" checked />
+              <strong>Comprador</strong>
+              <div class="muted" style="font-size:0.8rem;margin-top:0.25rem">Comprar productos frescos</div>
+            </label>
+            <label class="role-card">
+              <input type="radio" name="role" value="productor" />
+              <strong>Productor</strong>
+              <div class="muted" style="font-size:0.8rem;margin-top:0.25rem">Publicar y vender</div>
+            </label>
+          </div>
+          <label class="field" id="vereda-field" hidden>Vereda / zona
+            <input type="text" name="vereda" placeholder="Ej. Vereda Mancilla" />
+          </label>
+          <button class="btn btn--primary btn--block" type="submit">Crear cuenta</button>
+        </form>
+
+        <div class="demo-box">
+          Cuenta admin demo:
+          <button type="button" data-demo="admin@linagro.co">admin@linagro.co</button>
+          <div style="margin-top:0.35rem">Contraseña: <code>admin123</code></div>
+          <div style="margin-top:0.5rem">Productores de catálogo: <code>elrosal@linagro.co</code>, <code>esperanza@linagro.co</code>, <code>frutos@linagro.co</code> · clave <code>campo123</code></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

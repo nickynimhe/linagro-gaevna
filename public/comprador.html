@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comprador — LINAGRO GAEVNA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="sidebar__brand" href="/comprador">
+        <img src="/assets/logo.png" alt="" />
+        <span>LINAGRO</span>
+      </a>
+      <div class="sidebar__role">Comprador</div>
+      <a href="#/" class="nav-link is-active">Inicio</a>
+      <a href="#/catalogo" class="nav-link">Catálogo</a>
+      <a href="#/carrito" class="nav-link">Carrito <span id="cart-badge"></span></a>
+      <a href="#/favoritos" class="nav-link">Favoritos</a>
+      <a href="#/pedidos" class="nav-link">Mis pedidos</a>
+      <a href="#/envios" class="nav-link">Seguimiento</a>
+      <a href="#/productores" class="nav-link">Productores</a>
+      <a href="#/perfil" class="nav-link">Mi perfil</a>
+      <div class="sidebar__foot">
+        <div class="user-mini" id="user-mini"></div>
+        <button type="button" class="nav-btn" id="btn-logout">Cerrar sesión</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div id="view"></div>
+    </main>
+  </div>
+  <button class="mobile-toggle" id="menu-toggle" aria-label="Menú">☰</button>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/comprador.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LINAGRO GAEVNA — Del campo a tu mesa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="landing-header">
+    <a class="brand" href="/">
+      <img src="/assets/logo.png" alt="LINAGRO GAEVNA" />
+      <span>LINAGRO GAEVNA</span>
+    </a>
+    <nav class="landing-nav">
+      <a class="btn btn--ghost btn--sm" href="/login">Entrar</a>
+      <a class="btn btn--primary btn--sm" href="/login#registro">Crear cuenta</a>
+    </nav>
+  </header>
+
+  <section class="hero-landing">
+    <div>
+      <div class="hero-landing__kicker">Facatativá · Campo vivo</div>
+      <h1>Del surco<br />a tu cocina</h1>
+      <p class="hero-landing__lead">
+        Una plataforma digital que une a los productores de Facatativá con los consumidores,
+        elimina intermediarios y promueve precios justos.
+      </p>
+      <div class="hero-landing__actions">
+        <a class="btn btn--primary" href="/login">Comprar del campo</a>
+        <a class="btn btn--ghost" href="/login#registro">Soy productor</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="/assets/logo.png" alt="Logo LINAGRO GAEVNA S.A.S." />
+    </div>
+  </section>
+
+  <section class="features">
+    <article class="feature">
+      <span>🌱</span>
+      <h3>Producto fresco</h3>
+      <p>Papa, hortalizas y frutas directo de veredas locales.</p>
+    </article>
+    <article class="feature">
+      <span>🤝</span>
+      <h3>Sin intermediarios</h3>
+      <p>El productor acepta tu pedido y coordina el envío.</p>
+    </article>
+    <article class="feature">
+      <span>🚚</span>
+      <h3>Seguimiento real</h3>
+      <p>Mira si va pendiente, en camino o ya entregado.</p>
+    </article>
+    <article class="feature">
+      <span>📸</span>
+      <h3>Fotos del cultivo</h3>
+      <p>Cada productor muestra lo que cosecha, con confianza.</p>
+    </article>
+  </section>
+
+  <section class="farm-band">
+    <div class="farm-band__inner">
+      <img src="/assets/logo.png" alt="" />
+      <div>
+        <h2>LINAGRO GAEVNA S.A.S.</h2>
+        <p>
+          En línea vender productos agrícolas para abastecer. Comercio justo,
+          raíz campesina y entrega con trazabilidad desde Facatativá.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <img src="/assets/logo.png" alt="" />
+    <p><strong>LINAGRO GAEVNA S.A.S.</strong></p>
+    <p>322 548 8662 · linagrogaevna1613@gmail.com</p>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script>
+    if (Session.user && Session.token) {
+      location.replace(Session.panelFor(Session.user.role));
+    }
+  </script>
+</body>
+</html>
