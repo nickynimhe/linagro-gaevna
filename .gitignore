@@ -4,7 +4,7 @@ uploads/products/*
 uploads/avatars/*
 !uploads/products/.gitkeep
 !uploads/avatars/.gitkeep
-Nana/
+/Nana/
 .DS_Store
 *.log
 .env
